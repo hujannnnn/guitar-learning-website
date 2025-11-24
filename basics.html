@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn the essential parts of the guitar and how to hold and tune it.">
+    <title>Guitar Basics - Learn the Fundamentals</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav class="nav">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">Guitar Basics</span>
+            </div>
+            <ul class="nav-list">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="basics.html" class="nav-link active">Guitar Basics</a></li>
+                <li><a href="chords.html" class="nav-link">First Chords</a></li>
+                <li><a href="songs.html" class="nav-link">Simple Songs</a></li>
+                <li><a href="faq.html" class="nav-link">FAQ/Resources</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Main Content -->
+    <main>
+        <div class="container">
+            <h1 class="page-title">Guitar Basics</h1>
+            <div class="divider"></div>
+
+            <section class="section">
+                <h2 class="section-title">Parts of the Guitar</h2>
+                
+                <!-- Simple image slider - Feature #2 -->
+                <div class="slider">
+                    <div class="slide-box">
+                        <h3 id="slide-title">Headstock</h3>
+                        <p id="slide-text">The top of the guitar where the pegs are located. You can turn these pegs to tune each of the string to the correct pitch.</p>
+                    </div>
+                    
+                    <div class="slider-buttons">
+                        <button class="slider-btn" id="prev-btn">← Previous</button>
+                        <span id="slide-number">1 / 6</span>
+                        <button class="slider-btn" id="next-btn">Next →</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Guitar positioning Section -->
+            <section class="section">
+                <h2 class="section-title">How to Hold Your Guitar</h2>
+                
+                <div class="content-box">
+                    <h3>Sitting Position</h3>
+                    <ul>
+                        <li>Sit on a chair without armrests</li>
+                        <li>Rest the guitar's waist on your right thigh</li>
+                        <li>Keep the guitar body vertical, not tilted</li>
+                        <li>Your hand should move freely along the neck</li>
+                        <li>Keep your back straight and shoulders relaxed</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Interactive Guitar -->
+            <section class="section">
+                <h2 class="section-title">Try Playing the Guitar!</h2>
+                
+                <div class="content-box">
+                    <p class="guitar-instructions">
+                        <strong>Click on the strings below or press keys 1-6 on your keyboard to play the notes!</strong>
+                    </p>
+                    <p class="guitar-instructions">Keys: 1 = E (6th), 2 = A (5th), 3 = D (4th), 4 = G (3rd), 5 = B (2nd), 6 = E (1st)</p>
+                    
+                    <!-- Visual Guitar - Feature #3 -->
+                    <div class="virtual-guitar">
+                        <div class="guitar-string" data-note="e2" data-key="1">
+                            <span class="string-label">6. E String (Low E)</span>
+                            <div class="string-line string-thick"></div>
+                            <span class="key-hint">Press 1</span>
+                        </div>
+                        
+                        <div class="guitar-string" data-note="a2" data-key="2">
+                            <span class="string-label">5. A String</span>
+                            <div class="string-line string-thick"></div>
+                            <span class="key-hint">Press 2</span>
+                        </div>
+                        
+                        <div class="guitar-string" data-note="d3" data-key="3">
+                            <span class="string-label">4. D String</span>
+                            <div class="string-line string-medium"></div>
+                            <span class="key-hint">Press 3</span>
+                        </div>
+                        
+                        <div class="guitar-string" data-note="g3" data-key="4">
+                            <span class="string-label">3. G String</span>
+                            <div class="string-line string-medium"></div>
+                            <span class="key-hint">Press 4</span>
+                        </div>
+                        
+                        <div class="guitar-string" data-note="b3" data-key="5">
+                            <span class="string-label">2. B String</span>
+                            <div class="string-line string-thin"></div>
+                            <span class="key-hint">Press 5</span>
+                        </div>
+                        
+                        <div class="guitar-string" data-note="e4" data-key="6">
+                            <span class="string-label">1. E String (High E)</span>
+                            <div class="string-line string-thin"></div>
+                            <span class="key-hint">Press 6</span>
+                        </div>
+                    </div>
+                    
+                    <p class="playing-message" id="playing-message">Click a string or press a key!</p>
+                    
+                    <!-- Hidden audio -->
+                    <audio id="audio-e2" src="audio/e2.mp3" preload="auto"></audio>
+                    <audio id="audio-a2" src="audio/a2.mp3" preload="auto"></audio>
+                    <audio id="audio-d3" src="audio/d3.mp3" preload="auto"></audio>
+                    <audio id="audio-g3" src="audio/g3.mp3" preload="auto"></audio>
+                    <audio id="audio-b3" src="audio/b3.mp3" preload="auto"></audio>
+                    <audio id="audio-e4" src="audio/e4.mp3" preload="auto"></audio>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-line"></div>
+        <p>&copy; 2025 Guitar Basics Website</p>
+        <p>Resources: JustinGuitar · Ultimate Guitar · Fender Play</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

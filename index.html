@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn guitar from scratch with our beginner-friendly lessons.">
+    <title>Guitar Basics - Learn Guitar for Beginners</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav class="nav">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-text">Guitar Basics</span>
+            </div>
+            <ul class="nav-list">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="basics.html" class="nav-link">Guitar Basics</a></li>
+                <li><a href="chords.html" class="nav-link">First Chords</a></li>
+                <li><a href="songs.html" class="nav-link">Simple Songs</a></li>
+                <li><a href="faq.html" class="nav-link">FAQ/Resources</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Top banner section -->
+        <section class="banner">
+            <div class="banner-ornament">♪</div>
+            <h1>Learn Guitar from Scratch</h1>
+            <div class="banner-line"></div>
+            <p class="banner-text">Master the fundamentals of guitar with our beginner friendly lessons</p>
+            <a href="basics.html" class="banner-button">Begin Your Journey</a>
+            <div class="banner-ornament">♪</div>
+        </section>
+
+        <div class="container">
+            <!-- What You'll Learn -->
+            <section class="section">
+                <h2 class="section-title">What You'll Learn</h2>
+                <div class="divider"></div>
+                
+                <div class="card-grid">
+                    <div class="card">
+                        <h3>Guitar Basics</h3>
+                        <div class="card-line"></div>
+                        <p>Learn the parts of the guitar, proper holding techniques, and how to tune your instrument to get started</p>
+                    </div>
+                    
+                    <div class="card">
+                        <h3>Essential Chords</h3>
+                        <div class="card-line"></div>
+                        <p>Master this four fundamental chords that will allow you to play hundreds of songs easily</p>
+                    </div>
+                    
+                    <div class="card">
+                        <h3>Play Real Songs</h3>
+                        <div class="card-line"></div>
+                        <p>Start playing beginner songs and build your confidence as a guitarist</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Progress Tracker -->
+            <section class="section">
+                <h2 class="section-title">Your Learning Journey</h2>
+                <div class="divider"></div>
+                
+                <div class="progress-box">
+                    <h3>Track Your Progress</h3>
+                    <p class="progress-info">Check off each milestone as you completed!</p>
+                    
+                    <ul class="checklist">
+                        <li>
+                            <input type="checkbox" id="milestone1" class="checkbox">
+                            <label for="milestone1">Learned guitar parts</label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="milestone2" class="checkbox">
+                            <label for="milestone2">Learned proper holding technique</label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="milestone3" class="checkbox">
+                            <label for="milestone3">Learned how to tune</label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="milestone4" class="checkbox">
+                            <label for="milestone4">Practiced basic chords</label>
+                        </li>
+                        <li>
+                            <input type="checkbox" id="milestone5" class="checkbox">
+                            <label for="milestone5">Played first song</label>
+                        </li>
+                    </ul>
+                    
+                    <div class="progress-display">
+                        <p>Progress: <span id="progress-text">0 of 5 completed</span></p>
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progress-fill"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-line"></div>
+        <p>&copy; 2025 Guitar Basics Website</p>
+        <p>Resources: JustinGuitar · Ultimate Guitar · Fender Play</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
